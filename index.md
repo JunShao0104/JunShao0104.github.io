@@ -14,9 +14,9 @@ I obtained my master degree at <a href="https://umich.edu/" target="_blank"> Uni
 
 
 ## Research Interests
-- **Spatial Intelligence for Robotics: 3D Scene Reconstruction and Representation Learning for Robotic Perception.**
-- **Physical Scene Understanding: Multi-Modal, Semantic, and Physics-Aware Understanding of Interactive Environments.**
-- **World Models for Embodied AI: Perception-Driven World Models and Action Learning for Embodied Systems (e.g., Humanoids, Dexterous Hands).**
+- **Spatial Intelligence for Robotics:** 3D scene reconstruction and representation learning for robot perception.
+- **Physical Scene Understanding:** Multi-modal perception of the semantics and physical properties of interactive environments.
+- **World Models for Embodied AI:** Perception-driven world modeling and action learning for humanoids and dexterous hands.
 
 
 <!-- ## Course
