@@ -2,3 +2,16 @@
 ---
 
 @import "minimal-light";
+
+// Red, bold announcement text (used on the homepage between About Me and Research Interests).
+.notice {
+  color: #d32f2f;
+  font-weight: 700;
+}
+
+// A lighter red so the text stays readable on the dark-mode background.
+@media (prefers-color-scheme: dark) {
+  .notice {
+    color: #ff8a80;
+  }
+}

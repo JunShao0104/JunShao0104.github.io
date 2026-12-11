@@ -7,6 +7,33 @@
 
 
 
+
+<li>
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/wareverse_logo.png" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">Under Review</abbr>
+  </div>
+
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title">WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids</div>
+    <div class="author"><strong>Lingjun Zhao</strong>, Yanwei Du*, Andrew Li*, Yanyu Zhang, Patricio Vela, James Hays, Lu Gan.</div>
+    <div class="periodical"><em>Georgia Institute of Technology.</em></div>
+    <div class="links">
+    <!-- <a href="https://lunarlab-gatech.github.io/ShelfGaussian/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Website</a> -->
+      <!-- <a href="https://openreview.net/forum?id=K9q01jxD0C" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Paper</a> -->
+      <!-- <a href="https://github.com/Hanchao-Zhang/KTensors" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">GitHub</a>
+      <a href="https://pypi.org/project/KTensors/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Package</a>
+      <a href="assets/files/KTensors.bib" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTeX</a>
+      <strong><i style="color:#7b5aa6">arXiv.org</i></strong> -->
+    </div>
+  </div>
+</div>
+</li>
+
+
+
 <li>
 <div class="pub-row">
 
@@ -19,6 +46,33 @@
     <div class="title">NeuSP: Neural Point-based Semantic-Physical Continual Terrain Understanding for Off-Road Autonomous Driving</div>
     <div class="author"><strong>Lingjun Zhao</strong>, Marcus Greiff, Michael Thompson, Takeru Shirasawa, Lu Gan, John Subosits, Ray Zhang.</div>
     <div class="periodical"><em>Toyota Research Institute.</em></div>
+    <div class="links">
+    <!-- <a href="https://lunarlab-gatech.github.io/ShelfGaussian/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Website</a> -->
+      <!-- <a href="https://openreview.net/forum?id=K9q01jxD0C" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Paper</a> -->
+      <!-- <a href="https://github.com/Hanchao-Zhang/KTensors" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">GitHub</a>
+      <a href="https://pypi.org/project/KTensors/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Package</a>
+      <a href="assets/files/KTensors.bib" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTeX</a>
+      <strong><i style="color:#7b5aa6">arXiv.org</i></strong> -->
+    </div>
+  </div>
+</div>
+</li>
+
+
+
+
+<li>
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/comic_bench_logo.png" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">Under Review</abbr>
+  </div>
+
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title">CoMic-Bench: Benchmarking Decentralized Whole-Body Humanoid Collaboration</div>
+    <div class="author">Yandong Luo, Xinchen Du, Fengze Xie, <strong>Lingjun Zhao</strong>, Sen Na, Lu Gan.</div>
+    <div class="periodical"><em>Georgia Institute of Technology.</em></div>
     <div class="links">
     <!-- <a href="https://lunarlab-gatech.github.io/ShelfGaussian/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Website</a> -->
       <!-- <a href="https://openreview.net/forum?id=K9q01jxD0C" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Paper</a> -->

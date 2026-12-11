@@ -10,13 +10,13 @@ I obtained my master degree at <a href="https://umich.edu/" target="_blank"> Uni
 
 <!-- Outside of academia, I began my journey as an amateur soccer player since my middle school. You could also catch me on the badminton and table tennis courts. Photography and traveling are also my favorites. -->
 
-<!-- <span style="color:red;">I am actively seeking research internship opportunities for Summer 2027. If you are recruiting interns and think my background could be a good fit, I would appreciate hearing from you.</span> -->
+<p class="notice">I am actively seeking research internship opportunities for Summer 2027. If my background looks like a good fit for your team, I would love to hear from you!</p>
 
 
 ## Research Interests
-- **3D Vision for Robotics**
-- **Physical Scene Understanding**
-- **World Models for Embodied Dexterity**
+- **Spatial Intelligence for Robotics: 3D Scene Reconstruction and Representation Learning for Robotic Perception.**
+- **Physical Scene Understanding: Multi-Modal, Semantic, and Physics-Aware Understanding of Interactive Environments.**
+- **World Models for Embodied AI: Perception-Driven World Models and Action Learning for Embodied Systems (e.g., Humanoids, Dexterous Hands).**
 
 
 <!-- ## Course
