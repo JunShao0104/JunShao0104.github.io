@@ -118,7 +118,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/shelfgaussian_qualitative.png" class="teaser teaser-contain img-fluid z-depth-1">
+    <img src="assets/img/shelfgaussian_figures_borderless.gif" class="teaser teaser-contain img-fluid z-depth-1">
     <abbr class="badge">CVPR 2026 Findings</abbr>
   </div>
 
@@ -198,7 +198,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/gt_crkd_teacher_bev.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/crkd_figures_enlarged.gif" class="teaser teaser-contain img-fluid z-depth-1">
     <abbr class="badge">CVPR 2024</abbr>
   </div>
 
@@ -224,7 +224,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 5px;padding-left: 15px;">
-    <img src="assets/img/lirafusion_teaser.png" class="teaser teaser-contain img-fluid z-depth-1">
+    <img src="assets/img/lirafusion_figures.gif" class="teaser teaser-contain img-fluid z-depth-1">
     <abbr class="badge">ICRA 2024</abbr>
   </div>
 
@@ -250,7 +250,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/tactile sensor layout.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/tactile_sensor_figures.gif" class="teaser teaser-contain img-fluid z-depth-1">
     <abbr class="badge">IEEE Sensors Journal</abbr>
   </div>
 
@@ -267,26 +267,6 @@
   </div>
 </div>
 </li>
-
-
-
-<!-- <li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/surgical_robot_model_drawing.jpg" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">Undergraduate Thesis</abbr>
-  </div>
-
-  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-    <div class="title">Ophthalmic Surgical Robot Micro-manipulator Design</div>
-    <div class="author"><strong>Lingjun Zhao</strong></div>
-    <div class="periodical"><em>Tianjin University</em></div>
-    <div class="links">
-    </div>
-  </div>
-</div>
-</li> -->
 
 
 
