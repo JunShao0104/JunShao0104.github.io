@@ -12,7 +12,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/wareverse_logo.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/wareverse_demo.gif" class="teaser img-fluid z-depth-1">
     <abbr class="badge">Under Review</abbr>
   </div>
 
@@ -38,7 +38,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/neusp_teaser_new.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/neusp_demo.gif" class="teaser img-fluid z-depth-1">
     <abbr class="badge">Under Review</abbr>
   </div>
 
@@ -65,7 +65,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/comic_bench_logo.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/comic_bench_demo.gif" class="teaser img-fluid z-depth-1">
     <abbr class="badge">Under Review</abbr>
   </div>
 
@@ -92,7 +92,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/cogaussian_poster_qualitative.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/cogaussian_demo.gif" class="teaser img-fluid z-depth-1">
     <abbr class="badge">IROS 2026 SeMaNa Workshop</abbr>
   </div>
 
@@ -145,7 +145,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/GaussianFormer3D_teaser.jpg" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/gaussianformer3d_demo.gif" class="teaser img-fluid z-depth-1">
     <abbr class="badge">ICRA 2026</abbr>
   </div>
 
@@ -171,7 +171,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/DDHGS_teaser.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/ddhgs_demo.gif" class="teaser img-fluid z-depth-1">
     <abbr class="badge">3DV 2026</abbr>
   </div>
 
@@ -224,7 +224,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 5px;padding-left: 15px;">
-    <img src="assets/img/early_new_icra.jpg" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/lirafusion_teaser.png" class="teaser img-fluid z-depth-1">
     <abbr class="badge">ICRA 2024</abbr>
   </div>
 
