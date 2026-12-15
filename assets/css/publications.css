@@ -213,3 +213,8 @@ screen and (min-width: 480px) {
   margin-bottom: 5px;
   object-fit: cover;
 }
+/* Show the whole image (letterboxed) instead of cropping it to the teaser box */
+.publications ol.bibliography li .teaser.teaser-contain {
+  object-fit: contain;
+  background-color: #ffffff;
+}

@@ -118,7 +118,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/ShelfGaussian_teaser.jpg" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/shelfgaussian_qualitative.png" class="teaser teaser-contain img-fluid z-depth-1">
     <abbr class="badge">CVPR 2026 Findings</abbr>
   </div>
 
@@ -145,7 +145,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/gaussianformer3d_demo.gif" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/gaussianformer3d_demo.gif" class="teaser teaser-contain img-fluid z-depth-1">
     <abbr class="badge">ICRA 2026</abbr>
   </div>
 
@@ -224,7 +224,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 5px;padding-left: 15px;">
-    <img src="assets/img/lirafusion_teaser.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/lirafusion_teaser.png" class="teaser teaser-contain img-fluid z-depth-1">
     <abbr class="badge">ICRA 2024</abbr>
   </div>
 
