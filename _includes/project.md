@@ -176,7 +176,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title">Ophthalmic Surgical Robot Micro-manipulator Design</div>
     <div class="author">Undergraduate Thesis, directed by Prof. Fujun Wang</div>
-    <div class="periodical"><em>Tianjin University</em></div>
+    <div class="periodical"><em>01/2022 ~ 06/2022, Tianjin University</em></div>
     <div class="links">
     </div>
   </div>
