@@ -88,7 +88,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/eecs504_merge_drawing.jpg" class="teaser teaser-contain img-fluid z-depth-1">
+    <img src="assets/img/eecs504_style_transfer_top2.jpg" class="teaser teaser-contain img-fluid z-depth-1">
     <!-- <abbr class="badge">arXiv</abbr> -->
   </div>
 
@@ -169,7 +169,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/soft_robot_drawing.jpg" class="teaser teaser-contain img-fluid z-depth-1">
+    <img src="assets/img/soft_robot_top_row.jpg" class="teaser teaser-contain img-fluid z-depth-1">
     <!-- <abbr class="badge">arXiv</abbr> -->
   </div>
 
