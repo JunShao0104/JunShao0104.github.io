@@ -16,9 +16,9 @@ In summer 2026, I was also a research intern at <a href="https://www.tri.global/
 
 
 ## Research Interests
-- **Spatial Intelligence for Robotics:** 3D scene reconstruction and representation learning for robot perception.
+- **Spatial Intelligence for Robotics:** 3D scene reconstruction and representation learning for robot perception, navigation and object interaction.
 - **Physical Scene Understanding:** Multi-modal perception of the semantics and physical properties of interactive environments.
-- **World Models for Embodied AI:** Perception-driven world modeling and action learning for humanoids and dexterous hands.
+- **World Models for Embodied AI:** Physics-grounded world modeling and action learning for embodied systems (e.g., humanoids, dexterous hands).
 
 
 <!-- ## Course
