@@ -8,11 +8,13 @@ I'm Lingjun Zhao, a third-year PhD student in <a href="https://research.gatech.e
 
 I obtained my master degree at <a href="https://umich.edu/" target="_blank"> University of Michigan</a>'s <a href="https://robotics.umich.edu/" target="_blank"> Robotics Institute</a>, supervised by Prof.<a href="https://www.stonybrook.edu/mechanical-engineering/people/katherine_skinner_profile.html#contact" target="_blank">Katherine Skinner</a>. I worked as a research assistant in <a href="https://fcav.engin.umich.edu/" target="_blank">UM Ford Center for Autnonomous Vehicles (FCAV)</a>, working on perception and learning for self-driving cars. Prior to joining the master program, I completed my bachelor's degree in <a href="https://me.tju.edu.cn/enindex.jsp" target = "_blank">Mechanical Engineering</a> at <a href="http://www.tju.edu.cn/english/index.htm" target = "_blank"> Tianjin University</a>, where I was advised by Prof. <a href= "http://faculty.tju.edu.cn/FujunWang/en/index.htm" target = "_blank"> Fujun Wang</a> and Prof. <a href="http://faculty.tju.edu.cn/SongLe/en/index.htm" target = "_blank"> Le Song</a>. During my undergraduate period, I worked on soft robots, surgical robots and vision-based tactile sensors. 
 
-In summer 2026, I was also a research intern at <a href="https://www.tri.global/" target="_blank">Toyota Research Institute</a>, working on off-road autonomous driving with <a href="https://www.tri.global/our-work/human-interactive-driving" target="_blank">Human Interactive Driving Team</a>.
+In summer 2026, I was a research intern at <a href="https://www.tri.global/" target="_blank">Toyota Research Institute</a>, working on off-road autonomous driving with <a href="https://www.tri.global/our-work/human-interactive-driving" target="_blank">Human Interactive Driving Team</a>.
 
 <!-- Outside of academia, I began my journey as an amateur soccer player since my middle school. You could also catch me on the badminton and table tennis courts. Photography and traveling are also my favorites. -->
 
-<p class="notice">I am actively seeking research internship opportunities for Summer 2027. If my background looks like a good fit for your team, I would love to hear from you!</p>
+<p class="notice">I am looking for research internships for Summer 2027. If you think I might be a good fit for your team, I'd love to connect!</p>
+
+<p class="notice">I am excited to work with motivated master's and undergraduate students interested in real-to-sim-to-real or physical scene understanding. Feel free to reach out!</p>
 
 
 ## Research Interests
