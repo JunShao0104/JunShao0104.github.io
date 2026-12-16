@@ -12,9 +12,9 @@ In summer 2026, I was a research intern at <a href="https://www.tri.global/" tar
 
 <!-- Outside of academia, I began my journey as an amateur soccer player since my middle school. You could also catch me on the badminton and table tennis courts. Photography and traveling are also my favorites. -->
 
-<p class="notice">I am looking for research internships for Summer 2027. If you think I might be a good fit for your team, I'd love to connect!</p>
+<p class="notice"><i class="fas fa-briefcase"></i>&nbsp; <b>Internship:</b> I am looking for research internships for Summer 2027. If you think I might be a good fit for your team, I'd love to connect!</p>
 
-<p class="notice">I am excited to work with motivated master's and undergraduate students interested in real-to-sim-to-real or physical scene understanding. Feel free to reach out!</p>
+<p class="notice"><i class="fas fa-handshake"></i>&nbsp; <b>Collaboration:</b> I am open to collaborations on real-to-sim-to-real and physical scene understanding. Feel free to reach out!</p>
 
 
 ## Research Interests
