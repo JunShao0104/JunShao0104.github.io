@@ -21,7 +21,7 @@
     <div class="author"><strong>Lingjun Zhao</strong>, Yanwei Du*, Andrew Li*, Yanyu Zhang, Patricio Vela, James Hays, Lu Gan.</div>
     <div class="periodical"><em>Georgia Institute of Technology.</em></div>
     <div class="links">
-    <!-- <a href="https://lunarlab-gatech.github.io/ShelfGaussian/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Website</a> -->
+    <a href="https://lunarlab-gatech.github.io/WareVerse/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Website</a>
       <!-- <a href="https://openreview.net/forum?id=K9q01jxD0C" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Paper</a> -->
       <!-- <a href="https://github.com/Hanchao-Zhang/KTensors" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">GitHub</a>
       <a href="https://pypi.org/project/KTensors/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Package</a>
@@ -74,7 +74,7 @@
     <div class="author">Yandong Luo, Xinchen Du, Fengze Xie, <strong>Lingjun Zhao</strong>, Sen Na, Lu Gan.</div>
     <div class="periodical"><em>Georgia Institute of Technology.</em></div>
     <div class="links">
-    <!-- <a href="https://lunarlab-gatech.github.io/ShelfGaussian/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Website</a> -->
+    <a href="https://lunarlab-gatech.github.io/CoMic-Bench/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Website</a>
       <!-- <a href="https://openreview.net/forum?id=K9q01jxD0C" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Paper</a> -->
       <!-- <a href="https://github.com/Hanchao-Zhang/KTensors" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">GitHub</a>
       <a href="https://pypi.org/project/KTensors/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Package</a>
